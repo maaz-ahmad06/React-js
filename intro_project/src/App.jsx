@@ -11,7 +11,7 @@ const App = () => {
     <>
       <Navbar />
       <Hero />
-      <h1>Welcome {name}</h1>
+      <h1 className="text-4xl font-bold">Welcome {name}</h1>
       {price}
       <h2>Your name is {name}</h2>
       <p>Your Role is {isAdmin ? "Admin" : "User"}</p>
