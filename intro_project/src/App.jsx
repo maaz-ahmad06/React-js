@@ -1,6 +1,6 @@
 import React from "react";
+import Navbar from "./components/Navbar";
 // import Hero from "./components/Hero";
-// import Navbar from "./components/Navbar";
 import ProductCard from "./components/ProductCard";
 
 const App = () => {
@@ -49,12 +49,12 @@ const App = () => {
   
   return (
     <>
-      {/* <Navbar /> */}
+      <Navbar cartQuantity={10} />
       {/* <Hero /> */}
       
-      {[1,2,3,4,5,6,7,8,9].map((item, index) => (
+      {/* {[1,2,3,4,5,6,7,8,9].map((item, index) => (
         <p key={index}>{item}</p>
-      ))}
+      ))} */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 p-4">
         {products.map((item) => (
           <ProductCard key={item.id} data={item} />
